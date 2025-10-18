@@ -14,6 +14,7 @@ body {
   padding: 40px 30px;
   text-align: center;
   width: 350px;
+  max-width: 95vw;
 }
 .avatar {
   width: 120px;
@@ -33,12 +34,7 @@ body {
   align-items: center;
   justify-content: center;
 }
-.controls {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.mic-btn, .send-btn {
+.mic-btn, .send-btn, #nextBtn, #startBtn {
   background: #eab1c2;
   color: #fff;
   border: none;
@@ -47,8 +43,9 @@ body {
   font-size: 1.1em;
   cursor: pointer;
   transition: background 0.2s;
+  margin-bottom: 10px;
 }
-.mic-btn:hover, .send-btn:hover {
+.mic-btn:hover, .send-btn:hover, #nextBtn:hover, #startBtn:hover {
   background: #a03c6e;
 }
 #textInput {
@@ -57,4 +54,30 @@ body {
   padding: 10px;
   font-size: 1em;
   outline: none;
+}
+
+/* Responsive para móviles */
+@media (max-width: 480px) {
+  .container {
+    width: 95vw;
+    padding: 10vw 2vw;
+    border-radius: 10vw;
+  }
+  .avatar {
+    width: 40vw;
+    min-width: 100px;
+  }
+  .response-bubble {
+    font-size: 1em;
+    padding: 6vw 2vw;
+    min-height: 40px;
+  }
+  .mic-btn, .send-btn, #nextBtn, #startBtn {
+    font-size: 1em;
+    padding: 4vw 0;
+  }
+  #textInput {
+    font-size: 1em;
+    padding: 3vw 2vw;
+  }
 }
